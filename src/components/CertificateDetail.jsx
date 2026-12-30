@@ -351,7 +351,7 @@ const CertificateDetails = () => {
                 <img
                   src={
                     isEFSet
-                      ? "https://i.ibb.co.com/pjs5TN5Z/Official-EF-SET-Certificate- -Abdullah-Badres.jpg"
+                      ? "https://cert.efset.org/cK7kP4"
                       : certificate.image || "/placeholder.svg"
                   }
                   alt={certificate.title}
