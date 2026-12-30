@@ -261,7 +261,7 @@ export const certificateData = [
     id: "certEF",
     title: "English Proficiency Certificate - EF SET",
     description:
-      "Official English proficiency certification from Education First Standard English Test (EF SET), demonstrating B2 Upper Intermediate level competency in English language skills across reading, listening, writing, and speaking domains.",
+      "Official English proficiency certification from Education First Standard English Test (EF SET), demonstrating C1 Advanced level competency in English language skills across reading, listening, writing, and speaking domains.",
     image: "https://i.ibb.co.com/MkGgShv8/EF-SET-Certificate-1-page-0001.jpg",
     pdfUrl: null,
     issuedTo: "Abdullah Badres",
