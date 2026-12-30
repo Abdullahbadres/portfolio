@@ -262,14 +262,14 @@ export const certificateData = [
     title: "English Proficiency Certificate - EF SET",
     description:
       "Official English proficiency certification from Education First Standard English Test (EF SET), demonstrating B2 Upper Intermediate level competency in English language skills across reading, listening, writing, and speaking domains.",
-    image: "https://i.ibb.co.com/LXhGBnt4/EF-SET-Certificate-page-0001.jpg",
+    image: "https://i.ibb.co.com/MkGgShv8/EF-SET-Certificate-1-page-0001.jpg",
     pdfUrl: null,
     issuedTo: "Abdullah Badres",
-    duration: "10th June 2025",
-    grade: "51/100 (B2 Upper Intermediate)",
-    certificateNo: "EF-SET-2025-001",
+    duration: "30th December 2026",
+    grade: "66/100 (C1 Advanced)",
+    certificateNo: "EF-SET-2026-001",
     studentId: null,
-    verificationUrl: "https://cert.efset.org/en/HxuHPy",
+    verificationUrl: "https://cert.efset.org/cK7kP4",
     institution: "Education First Standard English Test (EF SET)",
     type: "language", // Special type for language certificate
     technologiesLearned: [
@@ -283,20 +283,20 @@ export const certificateData = [
       "International English Standards",
     ],
     keyFeatures: [
-      "CEFR B2 Upper Intermediate Level",
+      "CEFR C1 Advanced Level",
       "Comprehensive Language Assessment",
       "International Recognition",
       "Academic and Professional Validation",
       "Multi-skill Evaluation",
     ],
     // Additional EF SET specific data
-    efsetScore: "51/100",
-    cefrLevel: "B2 (Upper Intermediate)",
+    efsetScore: "66/100",
+    cefrLevel: "C1 (Advanced)",
     skillBreakdown: {
-      reading: { score: "39/100", level: "A2 Elementary" },
-      listening: { score: "60/100", level: "B2 Upper Intermediate" },
-      writing: { score: "48/100", level: "B1 Intermediate" },
-      speaking: { score: "58/100", level: "B2 Upper Intermediate" },
+      reading: { score: "83/100", level: "C2 Proficient" },
+      listening: { score: "55/100", level: "B2 Upper Intermediate" },
+      writing: { score: "59/100", level: "B2 Upper Intermediate" },
+      speaking: { score: "65/100", level: "C1 Advanced" },
     },
   },
 ]
